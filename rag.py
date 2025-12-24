@@ -8,7 +8,7 @@ client = OpenAI()
 
 chroma = chromadb.PersistentClient(path="./chroma_db")
 
-collection = chroma.get_collection("dotnet_docs")
+collection = chroma.get_or_create_collection("dotnet_docs")
 
 SYSTEM_PROMPT = """
 You are a technical assistant.

@@ -1,0 +1,94 @@
+{
+  "test_queries": [
+    {
+      "id": "q1",
+      "query": "What is async and await in C#?",
+      "relevant_docs": ["async_await.md"],
+      "category": "direct_factual"
+    },
+    {
+      "id": "q2",
+      "query": "Why should I avoid using async void?",
+      "relevant_docs": ["async_await.md"],
+      "category": "best_practice"
+    },
+    {
+      "id": "q3",
+      "query": "What is dependency injection?",
+      "relevant_docs": ["dependency_injection.md"],
+      "category": "direct_factual"
+    },
+    {
+      "id": "q4",
+      "query": "What are the benefits of using DI in my application?",
+      "relevant_docs": ["dependency_injection.md"],
+      "category": "conceptual"
+    },
+    {
+      "id": "q5",
+      "query": "How does garbage collection work in .NET?",
+      "relevant_docs": ["dotnet_gc.md"],
+      "category": "direct_factual"
+    },
+    {
+      "id": "q6",
+      "query": "What is the difference between Gen0, Gen1, and Gen2 in GC?",
+      "relevant_docs": ["dotnet_gc.md"],
+      "category": "conceptual"
+    },
+    {
+      "id": "q7",
+      "query": "What is DbContext in Entity Framework Core?",
+      "relevant_docs": ["ef_core_dbcontext.md"],
+      "category": "direct_factual"
+    },
+    {
+      "id": "q8",
+      "query": "How should I manage DbContext lifetime in my app?",
+      "relevant_docs": ["ef_core_dbcontext.md"],
+      "category": "best_practice"
+    },
+    {
+      "id": "q9",
+      "query": "What is the difference between threads and tasks?",
+      "relevant_docs": ["threading_vs_tasks.md"],
+      "category": "comparative"
+    },
+    {
+      "id": "q10",
+      "query": "When should I use Task instead of Thread?",
+      "relevant_docs": ["threading_vs_tasks.md"],
+      "category": "best_practice"
+    },
+    {
+      "id": "q11",
+      "query": "Can I use .Result or .Wait() to block async code?",
+      "relevant_docs": ["async_await.md"],
+      "category": "troubleshooting"
+    },
+    {
+      "id": "q12",
+      "query": "How do I register services for dependency injection?",
+      "relevant_docs": ["dependency_injection.md"],
+      "category": "how_to"
+    },
+    {
+      "id": "q13",
+      "query": "What happens when GC runs?",
+      "relevant_docs": ["dotnet_gc.md"],
+      "category": "conceptual"
+    },
+    {
+      "id": "q14",
+      "query": "Should I dispose DbContext manually?",
+      "relevant_docs": ["ef_core_dbcontext.md"],
+      "category": "best_practice"
+    },
+    {
+      "id": "q15",
+      "query": "Is it better to use async programming with tasks or threads for I/O operations?",
+      "relevant_docs": ["threading_vs_tasks.md", "async_await.md"],
+      "category": "comparative_multi_doc"
+    }
+  ]
+}

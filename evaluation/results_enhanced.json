@@ -1,0 +1,268 @@
+{
+  "timestamp": "2025-12-24T20:03:33.331349",
+  "total_queries": 15,
+  "recall_at_3_scores": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "answer_relevance_scores": [
+    1.0,
+    1.0,
+    0.9,
+    0.0,
+    0.0,
+    1.0,
+    1.0,
+    1.0,
+    0.9,
+    0.9,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    1.0
+  ],
+  "detailed_results": [
+    {
+      "query_id": "q1",
+      "query": "What is async and await in C#?",
+      "relevant_docs": [
+        "async_await.md"
+      ],
+      "retrieved_ids": [
+        "async_await.md_1",
+        "async_await.md_0",
+        "async_await.md_4"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "Async and await enable asynchronous programming without blocking threads. Async marks a method as asynchronous, and await pauses execution until the awaited Task completes, with the thread being retur...",
+      "answer_relevance": 1.0
+    },
+    {
+      "query_id": "q2",
+      "query": "Why should I avoid using async void?",
+      "relevant_docs": [
+        "async_await.md"
+      ],
+      "retrieved_ids": [
+        "async_await.md_3",
+        "async_await.md_2",
+        "async_await.md_1"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "You should avoid using async void because exceptions cannot be awaited and errors can crash the process. Async void should only be used for event handlers.",
+      "answer_relevance": 1.0
+    },
+    {
+      "query_id": "q3",
+      "query": "What is dependency injection?",
+      "relevant_docs": [
+        "dependency_injection.md"
+      ],
+      "retrieved_ids": [
+        "dependency_injection.md_0",
+        "dependency_injection.md_4",
+        "dependency_injection.md_1"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "Dependency Injection (DI) is a design pattern used to achieve loose coupling between classes.",
+      "answer_relevance": 0.9
+    },
+    {
+      "query_id": "q4",
+      "query": "What are the benefits of using DI in my application?",
+      "relevant_docs": [
+        "dependency_injection.md"
+      ],
+      "retrieved_ids": [
+        "dependency_injection.md_0",
+        "dependency_injection.md_4",
+        "dependency_injection.md_3"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q5",
+      "query": "How does garbage collection work in .NET?",
+      "relevant_docs": [
+        "dotnet_gc.md"
+      ],
+      "retrieved_ids": [
+        "dotnet_gc.md_0",
+        "dotnet_gc.md_1",
+        "dotnet_gc.md_4"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q6",
+      "query": "What is the difference between Gen0, Gen1, and Gen2 in GC?",
+      "relevant_docs": [
+        "dotnet_gc.md"
+      ],
+      "retrieved_ids": [
+        "dotnet_gc.md_1",
+        "dotnet_gc.md_0",
+        "dotnet_gc.md_3"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "Gen0, Gen1, and Gen2 refer to the categorization of objects on the managed heap based on their expected lifetime. In the .NET Garbage Collector:\n\n- **Generation 0 (Gen0):** This is for short-lived obj...",
+      "answer_relevance": 1.0
+    },
+    {
+      "query_id": "q7",
+      "query": "What is DbContext in Entity Framework Core?",
+      "relevant_docs": [
+        "ef_core_dbcontext.md"
+      ],
+      "retrieved_ids": [
+        "ef_core_dbcontext.md_0",
+        "ef_core_dbcontext.md_2",
+        "ef_core_dbcontext.md_1"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "DbContext in Entity Framework Core represents a session with the database and is the main class for querying and saving data.",
+      "answer_relevance": 1.0
+    },
+    {
+      "query_id": "q8",
+      "query": "How should I manage DbContext lifetime in my app?",
+      "relevant_docs": [
+        "ef_core_dbcontext.md"
+      ],
+      "retrieved_ids": [
+        "ef_core_dbcontext.md_2",
+        "ef_core_dbcontext.md_4",
+        "ef_core_dbcontext.md_3"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "You should manage DbContext with a scoped lifetime, use one DbContext per request, and dispose of it properly. Avoid registering DbContext as a singleton or sharing it across threads.",
+      "answer_relevance": 1.0
+    },
+    {
+      "query_id": "q9",
+      "query": "What is the difference between threads and tasks?",
+      "relevant_docs": [
+        "threading_vs_tasks.md"
+      ],
+      "retrieved_ids": [
+        "threading_vs_tasks.md_2",
+        "threading_vs_tasks.md_1",
+        "threading_vs_tasks.md_0"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "Threads are low-level OS-level execution units that are more expensive to create and manage, while tasks are higher-level abstractions that represent asynchronous operations and are managed by the Tas...",
+      "answer_relevance": 0.9
+    },
+    {
+      "query_id": "q10",
+      "query": "When should I use Task instead of Thread?",
+      "relevant_docs": [
+        "threading_vs_tasks.md"
+      ],
+      "retrieved_ids": [
+        "threading_vs_tasks.md_3",
+        "threading_vs_tasks.md_4",
+        "threading_vs_tasks.md_1"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "You should use Task instead of Thread for asynchronous I/O operations, parallel processing, and scalable server applications.",
+      "answer_relevance": 0.9
+    },
+    {
+      "query_id": "q11",
+      "query": "Can I use .Result or .Wait() to block async code?",
+      "relevant_docs": [
+        "async_await.md"
+      ],
+      "retrieved_ids": [
+        "async_await.md_2",
+        "async_await.md_1",
+        "async_await.md_4"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q12",
+      "query": "How do I register services for dependency injection?",
+      "relevant_docs": [
+        "dependency_injection.md"
+      ],
+      "retrieved_ids": [
+        "dependency_injection.md_4",
+        "dependency_injection.md_3",
+        "dependency_injection.md_1"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q13",
+      "query": "What happens when GC runs?",
+      "relevant_docs": [
+        "dotnet_gc.md"
+      ],
+      "retrieved_ids": [
+        "dotnet_gc.md_2",
+        "dotnet_gc.md_3",
+        "dotnet_gc.md_0"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q14",
+      "query": "Should I dispose DbContext manually?",
+      "relevant_docs": [
+        "ef_core_dbcontext.md"
+      ],
+      "retrieved_ids": [
+        "ef_core_dbcontext.md_4",
+        "ef_core_dbcontext.md_2",
+        "ef_core_dbcontext.md_3"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "I am struggling to answer this question.",
+      "answer_relevance": 0.0
+    },
+    {
+      "query_id": "q15",
+      "query": "Is it better to use async programming with tasks or threads for I/O operations?",
+      "relevant_docs": [
+        "threading_vs_tasks.md",
+        "async_await.md"
+      ],
+      "retrieved_ids": [
+        "threading_vs_tasks.md_4",
+        "threading_vs_tasks.md_5",
+        "threading_vs_tasks.md_3"
+      ],
+      "recall_at_3": 1.0,
+      "answer": "It is better to use async programming with tasks for I/O operations.",
+      "answer_relevance": 1.0
+    }
+  ],
+  "avg_recall_at_3": 1.0,
+  "avg_answer_relevance": 0.58
+}
